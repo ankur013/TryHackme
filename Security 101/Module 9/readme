@@ -1,0 +1,7 @@
+This directory contains answers and step-by-step walkthroughs for the labs completed in Module 9 of TryHackMe's security path, including:
+
+Hydra brute-forcing (web login & SSH)
+Subdomain enumeration with Gobuster (vhost & dns modes)
+Directory/file enumeration with Gobuster
+Exploitation via reverse shell
+Exploitation via malicious file upload (RCE)
